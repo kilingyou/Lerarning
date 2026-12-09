@@ -15,6 +15,13 @@
     </properties>
 
     <dependencies>
+<!--        AOP依赖-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-aop</artifactId>
+            <version>3.2.2</version>
+        </dependency>
+<!--        StopWatch依赖-->
         <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-lang3</artifactId>

@@ -1,0 +1,3 @@
+com\pkj\aop\TestAop.class
+com\pkj\aop\LoggingAspect.class
+com\pkj\aop\DemoService.class
